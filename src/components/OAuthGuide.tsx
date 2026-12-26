@@ -11,13 +11,17 @@ interface OAuthGuideProps {
   copiedKey: string | null;
 }
 
-export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
-  const [githubUser, setGithubUser] = useState('seri-automations');
-  const [repoName, setRepoName] = useState('n8n-oauth-pages');
+const DEFAULT_USER = 'seriautomations-dev';
+const DEFAULT_REPO = 'n8n-app-info';
 
-  const safeUser = githubUser.trim() || 'tu-usuario';
-  const safeRepo = repoName.trim() || 'tu-repositorio';
+export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
+  const [githubUser, setGithubUser] = useState(DEFAULT_USER);
+  const [repoName, setRepoName] = useState(DEFAULT_REPO);
+
+  const safeUser = githubUser.trim() || DEFAULT_USER;
+  const safeRepo = repoName.trim() || DEFAULT_REPO;
   const baseUrl = `https://${safeUser}.github.io/${safeRepo}/`;
+  const repoUrl = `https://github.com/${safeUser}/${safeRepo}`;
 
   const fields = [
     {
@@ -41,6 +45,11 @@ export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
       value: `${safeUser}.github.io`,
     },
     {
+      key: 'repo',
+      label: 'Repositorio de GitHub',
+      value: repoUrl,
+    },
+    {
       key: 'email',
       label: 'Correo de asistencia y desarrollador',
       value: 'seri.automations@gmail.com',
@@ -50,8 +59,8 @@ export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
   const steps = [
     {
       number: '01',
-      title: 'Crear un repositorio público en GitHub',
-      detail: 'Puedes llamarlo, por ejemplo, n8n-oauth-pages. GitHub Pages gratuito requiere que el repositorio sea público.',
+      title: 'Verificar el repositorio público',
+      detail: `Asegúrate de que ${safeUser}/${safeRepo} sea público en GitHub para poder activar GitHub Pages gratuito.`,
     },
     {
       number: '02',
@@ -77,7 +86,7 @@ export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
           Publicación en GitHub Pages y Google OAuth
         </h2>
         <p className="max-w-2xl text-[15px] leading-relaxed text-slate-600">
-          Sigue estos cuatro pasos para publicar el sitio y obtener las direcciones exactas que pide
+          Sigue estos cuatro pasos para publicar el sitio y copiar las direcciones exactas que pide
           la pantalla de consentimiento de OAuth en Google Cloud Console.
         </p>
       </div>
@@ -102,7 +111,7 @@ export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
             Generador de URLs para Google Cloud Console
           </h3>
           <p className="text-sm text-slate-600">
-            Escribe tu usuario y nombre de repositorio de GitHub para copiar cada campo listo.
+            Precargado con tu repositorio real. Puedes editar los campos si alguna vez cambias el nombre.
           </p>
         </div>
 
@@ -113,7 +122,7 @@ export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
               type="text"
               value={githubUser}
               onChange={(event) => setGithubUser(event.target.value)}
-              placeholder="tu-usuario"
+              placeholder={DEFAULT_USER}
               className="w-full rounded-md border border-slate-300 bg-white px-3 py-2 font-mono text-sm text-slate-900 outline-none transition-colors focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15"
             />
           </label>
@@ -124,7 +133,7 @@ export function OAuthGuide({onCopyText, copiedKey}: OAuthGuideProps) {
               type="text"
               value={repoName}
               onChange={(event) => setRepoName(event.target.value)}
-              placeholder="n8n-oauth-pages"
+              placeholder={DEFAULT_REPO}
               className="w-full rounded-md border border-slate-300 bg-white px-3 py-2 font-mono text-sm text-slate-900 outline-none transition-colors focus:border-blue-600 focus:ring-2 focus:ring-blue-600/15"
             />
           </label>

@@ -4,6 +4,9 @@ Sitio web estático minimalista (HTML y CSS puro, sin dependencias externas ni f
 
 La aplicación conectada es de uso personal con **n8n** para automatizar flujos de trabajo entre **Google Drive** y **Google Sheets**.
 
+- **Repositorio:** https://github.com/seriautomations-dev/n8n-app-info
+- **Sitio publicado:** https://seriautomations-dev.github.io/n8n-app-info/
+
 ## Archivos incluidos
 
 - `index.html`: Página principal con la descripción de la aplicación y enlaces legales.
@@ -13,24 +16,24 @@ La aplicación conectada es de uso personal con **n8n** para automatizar flujos 
 
 ## Cómo activar GitHub Pages
 
-1. Asegúrate de que este repositorio sea **público** y contenga los archivos en la raíz de la rama `main`.
+1. Asegúrate de que el repositorio `seriautomations-dev/n8n-app-info` sea **público** y contenga los archivos en la raíz de la rama `main`.
 2. Ve a **Settings** (Configuración) del repositorio.
 3. En el menú lateral izquierdo, haz clic en **Pages**.
 4. En **Build and deployment**, selecciona:
    - **Source:** `Deploy from a branch`
    - **Branch:** `main` y carpeta `/ (root)`
 5. Haz clic en **Save** (Guardar).
-6. Espera uno o dos minutos y recarga la página: GitHub mostrará la URL pública con el formato:
-   `https://<tu-usuario>.github.io/<nombre-del-repositorio>/`
+6. Espera uno o dos minutos y recarga la página: GitHub publicará el sitio en:
+   https://seriautomations-dev.github.io/n8n-app-info/
 
 ## URLs para Google Cloud Console (OAuth)
 
 Una vez activo GitHub Pages, configura estas direcciones en **APIs y servicios > Pantalla de consentimiento de OAuth**:
 
-- **Página principal de la aplicación:** `https://<tu-usuario>.github.io/<nombre-del-repositorio>/`
-- **Política de privacidad:** `https://<tu-usuario>.github.io/<nombre-del-repositorio>/privacy.html`
-- **Condiciones del servicio:** `https://<tu-usuario>.github.io/<nombre-del-repositorio>/terms.html`
-- **Dominio autorizado:** `<tu-usuario>.github.io`
+- **Página principal de la aplicación:** https://seriautomations-dev.github.io/n8n-app-info/
+- **Política de privacidad:** https://seriautomations-dev.github.io/n8n-app-info/privacy.html
+- **Condiciones del servicio:** https://seriautomations-dev.github.io/n8n-app-info/terms.html
+- **Dominio autorizado:** `seriautomations-dev.github.io`
 
 ## Contacto
 

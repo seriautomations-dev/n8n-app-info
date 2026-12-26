@@ -15,6 +15,11 @@ const INDEX_HTML = `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Automatización n8n Personal</title>
   <meta name="description" content="Herramienta de uso privado para gestionar y automatizar flujos de trabajo entre Google Drive y Google Sheets.">
+  <link rel="canonical" href="https://seriautomations-dev.github.io/n8n-app-info/">
+  <meta property="og:title" content="Automatización n8n Personal">
+  <meta property="og:description" content="Herramienta de uso privado para gestionar y automatizar flujos de trabajo entre Google Drive y Google Sheets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seriautomations-dev.github.io/n8n-app-info/">
   <style>
     :root {
       color-scheme: light;
@@ -188,7 +193,7 @@ const INDEX_HTML = `<!DOCTYPE html>
   <footer>
     <span>&copy; 2026 Automatización n8n Personal</span>
     <span>
-      <a href="privacy.html">Privacidad</a> · <a href="terms.html">Condiciones</a>
+      <a href="privacy.html">Privacidad</a> · <a href="terms.html">Condiciones</a> · <a href="https://github.com/seriautomations-dev/n8n-app-info" rel="noopener noreferrer">GitHub</a>
     </span>
   </footer>
 </body>
@@ -202,6 +207,11 @@ const PRIVACY_HTML = `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Política de Privacidad — Automatización n8n Personal</title>
   <meta name="description" content="Política de privacidad de la aplicación personal de automatización n8n para Google Drive y Google Sheets.">
+  <link rel="canonical" href="https://seriautomations-dev.github.io/n8n-app-info/privacy.html">
+  <meta property="og:title" content="Política de Privacidad — Automatización n8n Personal">
+  <meta property="og:description" content="Política de privacidad de la aplicación personal de automatización n8n para Google Drive y Google Sheets.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seriautomations-dev.github.io/n8n-app-info/privacy.html">
   <style>
     :root {
       color-scheme: light;
@@ -406,7 +416,7 @@ const PRIVACY_HTML = `<!DOCTYPE html>
   <footer>
     <span>&copy; 2026 Automatización n8n Personal</span>
     <span>
-      <a href="index.html">Inicio</a> · <a href="terms.html">Condiciones del Servicio</a>
+      <a href="index.html">Inicio</a> · <a href="terms.html">Condiciones del Servicio</a> · <a href="https://github.com/seriautomations-dev/n8n-app-info" rel="noopener noreferrer">GitHub</a>
     </span>
   </footer>
 </body>
@@ -420,6 +430,11 @@ const TERMS_HTML = `<!DOCTYPE html>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Condiciones del Servicio — Automatización n8n Personal</title>
   <meta name="description" content="Condiciones del servicio de uso privado para Automatización n8n Personal.">
+  <link rel="canonical" href="https://seriautomations-dev.github.io/n8n-app-info/terms.html">
+  <meta property="og:title" content="Condiciones del Servicio — Automatización n8n Personal">
+  <meta property="og:description" content="Condiciones del servicio de uso privado para Automatización n8n Personal.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://seriautomations-dev.github.io/n8n-app-info/terms.html">
   <style>
     :root {
       color-scheme: light;
@@ -591,7 +606,7 @@ const TERMS_HTML = `<!DOCTYPE html>
   <footer>
     <span>&copy; 2026 Automatización n8n Personal</span>
     <span>
-      <a href="index.html">Inicio</a> · <a href="privacy.html">Política de Privacidad</a>
+      <a href="index.html">Inicio</a> · <a href="privacy.html">Política de Privacidad</a> · <a href="https://github.com/seriautomations-dev/n8n-app-info" rel="noopener noreferrer">GitHub</a>
     </span>
   </footer>
 </body>
@@ -604,6 +619,9 @@ Sitio web estático minimalista (HTML y CSS puro, sin dependencias externas ni f
 
 La aplicación conectada es de uso personal con **n8n** para automatizar flujos de trabajo entre **Google Drive** y **Google Sheets**.
 
+- **Repositorio:** https://github.com/seriautomations-dev/n8n-app-info
+- **Sitio publicado:** https://seriautomations-dev.github.io/n8n-app-info/
+
 ## Archivos incluidos
 
 - \`index.html\`: Página principal con la descripción de la aplicación y enlaces legales.
@@ -613,24 +631,24 @@ La aplicación conectada es de uso personal con **n8n** para automatizar flujos 
 
 ## Cómo activar GitHub Pages
 
-1. Asegúrate de que este repositorio sea **público** y contenga los archivos en la raíz de la rama \`main\`.
+1. Asegúrate de que el repositorio \`seriautomations-dev/n8n-app-info\` sea **público** y contenga los archivos en la raíz de la rama \`main\`.
 2. Ve a **Settings** (Configuración) del repositorio.
 3. En el menú lateral izquierdo, haz clic en **Pages**.
 4. En **Build and deployment**, selecciona:
    - **Source:** \`Deploy from a branch\`
    - **Branch:** \`main\` y carpeta \`/ (root)\`
 5. Haz clic en **Save** (Guardar).
-6. Espera uno o dos minutos y recarga la página: GitHub mostrará la URL pública con el formato:
-   \`https://<tu-usuario>.github.io/<nombre-del-repositorio>/\`
+6. Espera uno o dos minutos y recarga la página: GitHub publicará el sitio en:
+   https://seriautomations-dev.github.io/n8n-app-info/
 
 ## URLs para Google Cloud Console (OAuth)
 
 Una vez activo GitHub Pages, configura estas direcciones en **APIs y servicios > Pantalla de consentimiento de OAuth**:
 
-- **Página principal de la aplicación:** \`https://<tu-usuario>.github.io/<nombre-del-repositorio>/\`
-- **Política de privacidad:** \`https://<tu-usuario>.github.io/<nombre-del-repositorio>/privacy.html\`
-- **Condiciones del servicio:** \`https://<tu-usuario>.github.io/<nombre-del-repositorio>/terms.html\`
-- **Dominio autorizado:** \`<tu-usuario>.github.io\`
+- **Página principal de la aplicación:** https://seriautomations-dev.github.io/n8n-app-info/
+- **Política de privacidad:** https://seriautomations-dev.github.io/n8n-app-info/privacy.html
+- **Condiciones del servicio:** https://seriautomations-dev.github.io/n8n-app-info/terms.html
+- **Dominio autorizado:** \`seriautomations-dev.github.io\`
 
 ## Contacto
 

@@ -117,7 +117,7 @@ export default function App() {
         content: file.content,
       })),
     );
-    triggerDownload(zipBlob, 'n8n-oauth-github-pages.zip');
+    triggerDownload(zipBlob, 'n8n-app-info-github-pages.zip');
   };
 
   const selectFile = (fileId: StaticFileEntry['id']) => {
@@ -334,7 +334,7 @@ export default function App() {
                   <div className="overflow-hidden rounded-lg border border-slate-200 bg-white">
                     <div className="flex items-center justify-between gap-4 border-b border-slate-200 bg-slate-50 px-4 py-2.5 text-xs text-slate-500">
                       <span className="truncate font-mono">
-                        tu-usuario.github.io/n8n-oauth-pages/
+                        seriautomations-dev.github.io/n8n-app-info/
                         {activeFile.id === 'index.html' ? '' : activeFile.filename}
                       </span>
                       <span className="shrink-0">Vista previa del archivo estático</span>

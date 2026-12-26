@@ -1,0 +1,6 @@
+{
+  "name": "Automatización n8n Personal",
+  "description": "Sitio web estático minimalista (index.html, privacy.html, terms.html y README.md) listo para publicar en GitHub Pages y configurar Google OAuth para automatizaciones personales con n8n.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

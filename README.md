@@ -1,11 +1,37 @@
-<div align="center">
+# Automatización n8n Personal
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Sitio web estático minimalista (HTML y CSS puro, sin dependencias externas ni frameworks) utilizado como página principal, política de privacidad y condiciones del servicio para la pantalla de consentimiento de **Google OAuth** en Google Cloud Console.
 
-  <h1>Built with AI Studio</h2>
+La aplicación conectada es de uso personal con **n8n** para automatizar flujos de trabajo entre **Google Drive** y **Google Sheets**.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Archivos incluidos
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+- `index.html`: Página principal con la descripción de la aplicación y enlaces legales.
+- `privacy.html`: Política de privacidad adaptada a los requisitos básicos de Google OAuth.
+- `terms.html`: Condiciones del servicio de uso privado ("tal cual").
+- `README.md`: Documentación e instrucciones de publicación.
 
-</div>
+## Cómo activar GitHub Pages
+
+1. Asegúrate de que este repositorio sea **público** y contenga los archivos en la raíz de la rama `main`.
+2. Ve a **Settings** (Configuración) del repositorio.
+3. En el menú lateral izquierdo, haz clic en **Pages**.
+4. En **Build and deployment**, selecciona:
+   - **Source:** `Deploy from a branch`
+   - **Branch:** `main` y carpeta `/ (root)`
+5. Haz clic en **Save** (Guardar).
+6. Espera uno o dos minutos y recarga la página: GitHub mostrará la URL pública con el formato:
+   `https://<tu-usuario>.github.io/<nombre-del-repositorio>/`
+
+## URLs para Google Cloud Console (OAuth)
+
+Una vez activo GitHub Pages, configura estas direcciones en **APIs y servicios > Pantalla de consentimiento de OAuth**:
+
+- **Página principal de la aplicación:** `https://<tu-usuario>.github.io/<nombre-del-repositorio>/`
+- **Política de privacidad:** `https://<tu-usuario>.github.io/<nombre-del-repositorio>/privacy.html`
+- **Condiciones del servicio:** `https://<tu-usuario>.github.io/<nombre-del-repositorio>/terms.html`
+- **Dominio autorizado:** `<tu-usuario>.github.io`
+
+## Contacto
+
+seri.automations@gmail.com
